@@ -1,0 +1,5 @@
+{
+  "name": "WinFile 智能整理 AI",
+  "description": "一个智能工具，帮助您利用 Gemini AI 根据文件名模式生成分类脚本来整理 Windows 文件夹。",
+  "requestFramePermissions": []
+}
